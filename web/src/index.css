@@ -1,0 +1,35 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-display: 'Jua', system-ui, sans-serif;
+  --font-sans:
+    'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+
+  --color-surface: #fffbf7;
+  --color-surface-elevated: #ffffff;
+  --color-peach: #ffb4a8;
+  --color-peach-soft: #ffe8e3;
+  --color-mint: #a8dcc8;
+  --color-mint-soft: #e6f5ee;
+  --color-butter: #ffe9a8;
+  --color-text: #4a4458;
+  --color-text-muted: #8b8496;
+  --color-stroke: #efe8e4;
+
+  --shadow-card: 0 8px 24px rgb(74 68 88 / 0.08);
+  --radius-card: 1.25rem;
+}
+
+@layer base {
+  html {
+    @apply antialiased;
+  }
+
+  body {
+    @apply m-0 min-h-svh bg-surface font-sans text-text;
+  }
+
+  #root {
+    @apply min-h-svh;
+  }
+}
